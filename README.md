@@ -8,7 +8,7 @@ My interests include desktop application development, web development, database 
 
 My goal is to pursue a career in software development while continuing to strengthen my technical skills and gain experience with professional development workflows.
 
-<detail>
+<details>
 <summary><strong>Technical Skills</strong></summary>
   
 ## Technical Skills
@@ -48,7 +48,9 @@ My goal is to pursue a career in software development while continuing to streng
 - AWS Lambda
 - Amazon API Gateway
 
-</detail>
+</details>
+<details>
+<summary><strong>Featured Projects</strong></summary>
 
 ## Featured Projects
 
@@ -60,6 +62,10 @@ My goal is to pursue a career in software development while continuing to streng
 | [ProjectAndIssueTracker](https://github.com/wschabel/ProjectAndIssueTracker) | Java | Console-based project and issue management application using SQLite and JDBC. |
 | [JavaImageFilterViewer](https://github.com/wschabel/JavaImageFilterViewer) | Java | Image processing application featuring grayscale, color inversion, and brightness adjustment. |
 | [ScriptureGenerator](https://github.com/wschabel/ScriptureGenerator) | Python | Desktop scripture generator featuring categorized content and automated unit tests. |
+
+</details>
+<details>
+<summary><strong>Current Projects</strong></summary>
 
 ## Current Projects
 
@@ -100,6 +106,10 @@ The objective is to strengthen my ability to work independently within a large, 
 
 **Status:** Ongoing professional development — Private repository.
 
+</details>
+<details>
+<summary><strong>Currently Learning</strong></summary>
+
 ## Currently Learning
 
 - Cloud application development with AWS.
@@ -109,11 +119,19 @@ The objective is to strengthen my ability to work independently within a large, 
 - Continuous integration and deployment.
 - Maintaining and extending existing codebases.
 
+</details>
+<details>
+<summary><strong>Development Philosophy</strong></summary>
+
 ## Development Philosophy
 
 I believe software should be designed with maintainability, reliability, and usability in mind. I value clear separation of responsibilities, modular architecture, meaningful documentation, and continuous improvement.
 
 I strive to understand not only how to implement a solution, but also why that solution works and how it can be improved.
+
+</details>
+<details>
+<summary><strong>Professional Goals</strong></summary>
 
 ## Professional Goals
 
@@ -123,12 +141,17 @@ I strive to understand not only how to implement a solution, but also why that s
 - Continue developing independent problem-solving skills.
 - Build software that provides meaningful value to its users.
 
+</details>
+<details>
+<summary><strong>Connect With Me</strong></summary>
+
 ## Connect With Me
 
 - [LinkedIn](https://www.linkedin.com/in/william-schabel-710319121)
 - [GitHub](https://github.com/wschabel)
 - [Website — Viper Nest](https://vipernest.amplify.app)
 
+</details>
 ---
 
 Thank you for visiting my profile and exploring my projects.
