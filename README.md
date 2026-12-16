@@ -10,7 +10,7 @@ My goal is to pursue a career in software development while continuing to streng
 
 ## Technical Skills
 
-### Programming Languages
+### Languages and Web Technologies
 
 - C#
 - Python
