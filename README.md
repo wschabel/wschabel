@@ -152,6 +152,7 @@ I strive to understand not only how to implement a solution, but also why that s
 - [Website — Viper Nest](https://vipernest.amplify.app)
 
 </details>
+
 ---
 
 Thank you for visiting my profile and exploring my projects.
