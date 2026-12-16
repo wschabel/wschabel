@@ -8,6 +8,9 @@ My interests include desktop application development, web development, database 
 
 My goal is to pursue a career in software development while continuing to strengthen my technical skills and gain experience with professional development workflows.
 
+<detail>
+<summary><strong>Technical Skills</strong></summary>
+  
 ## Technical Skills
 
 ### Languages and Web Technologies
@@ -44,6 +47,8 @@ My goal is to pursue a career in software development while continuing to streng
 - AWS Amplify
 - AWS Lambda
 - Amazon API Gateway
+
+</detail>
 
 ## Featured Projects
 
